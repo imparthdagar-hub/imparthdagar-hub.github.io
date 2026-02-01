@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Rixi ❤️</title>
+  <style>
+    /* --- Basic Reset --- */
+    * {margin:0; padding:0; box-sizing:border-box; font-family: 'Georgia', serif;}body {
+  background: linear-gradient(135deg, #0a1f3b, #122b54);
+  color: #f0f0f0;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* --- Floating Elements with Random Movement --- */
+.float-heart, .float-paw {
+  position: absolute;
+  opacity: 0.8;
+  font-size: 2rem;
+  animation: floatAnim linear infinite;
+}
+
+@keyframes floatAnim {
+  0% {transform: translateY(100vh) translateX(0) rotate(0deg); opacity:0;}
+  10% {opacity:0.8;}
+  50% {opacity:0.9;}
+  100% {transform: translateY(-10vh) translateX(50vw) rotate(360deg); opacity:0;}
+}
+
+/* Randomize duration and starting X */
+.float-heart:nth-child(1) {animation-duration: 14s; left:10%;}
+.float-heart:nth-child(2) {animation-duration: 12s; left:70%;}
+.float-paw:nth-child(3) {animation-duration: 16s; left:30%;}
+.float-paw:nth-child(4) {animation-duration: 18s; left:80%;}
+
+/* --- Container --- */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 50px 20px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 6px #000;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 50px;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 4px #000;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  line-height: 1.7;
+}
+
+.photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  margin: 20px auto;
+  object-fit: cover;
+  box-shadow: 0 0 15px #fff;
+  transition: transform 0.5s;
+}
+.photo:hover { transform: scale(1.05); }
+
+.heart-signature {
+  font-size: 1.3rem;
+  margin-top: 50px;
+  font-style: italic;
+}
+
+/* --- Section Fade In --- */
+.fade-section {
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeIn 1.5s forwards;
+}
+.fade-section:nth-child(1) {animation-delay: 0.3s;}
+.fade-section:nth-child(2) {animation-delay: 0.8s;}
+.fade-section:nth-child(3) {animation-delay: 1.3s;}
+.fade-section:nth-child(4) {animation-delay: 1.8s;}
+
+@keyframes fadeIn {
+  to {opacity:1; transform: translateY(0);}
+}
+
+footer {
+  margin-top: 80px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+  </style>
+</head>
+<body>  <!-- --- Floating Hearts & Paws --- -->  <div class="float-heart">❤️</div>
+  <div class="float-heart">❤️</div>
+  <div class="float-paw">🐾</div>
+  <div class="float-paw">🐾</div>  <div class="container"><!-- Greeting -->
+<div class="fade-section">
+  <h1>For Rixi ❤️</h1>
+  <img src="https://i.postimg.cc/W1bYTP3w/533189982-1862828200948030-201150695339594407-n-2.jpg" alt="Rixi" class="photo">
+  <p>To the one who brightens every moment, this little world is just for you.</p>
+</div>
+
+<!-- Memories -->
+<div class="fade-section">
+  <h2>Little things I adore about you</h2>
+  <p>The way you playfully behave like a little cat always melts my heart.</p>
+  <p>Your gentle shyness on calls makes every moment with you feel precious and magical.</p>
+</div>
+
+<!-- Promise -->
+<div class="fade-section">
+  <h2>My Promise</h2>
+  <p>I may not be perfect, but I promise to always choose you, to cherish our little moments, and to make distance feel smaller whenever I can.</p>
+</div>
+
+<!-- Valentine Note -->
+<div class="fade-section">
+  <h2>Happy Valentine’s Day, Rixi!</h2>
+  <p>This is not just a site, it’s a piece of my heart, made only for you. May this day feel as special as you make my life every day.</p>
+  <div class="heart-signature">— Baka Boi ❤️</div>
+</div>
+
+  </div>  <footer class="fade-section">Made with love, for the most special girl in the universe.</footer>  <script>
+    // Randomize floating positions and animation durations
+    const floats = document.querySelectorAll('.float-heart, .float-paw');
+    floats.forEach(el => {
+      el.style.left = Math.random() * 90 + 'vw';
+      el.style.animationDuration = (12 + Math.random() * 6) + 's';
+      el.style.fontSize = (1.5 + Math.random() * 1.5) + 'rem';
+    });
+  </script></body>
+  </html>
